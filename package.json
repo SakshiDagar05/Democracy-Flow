@@ -1,0 +1,12 @@
+{
+  "name": "election-assistant",
+  "version": "1.0.0",
+  "description": "Indian Election Assistant",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}

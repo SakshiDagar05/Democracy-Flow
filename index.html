@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Election Assistant</title>
+    <meta name="description" content="An interactive assistant to learn about the Indian Election process, timelines, and systems.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Indian Election <span>Assistant</span></h1>
+                <p>Understand the world's largest democratic process through interactive timelines, flashcards, and quizzes.</p>
+            </div>
+            <div class="decorative-shapes">
+                <div class="shape shape-saffron"></div>
+                <div class="shape shape-green"></div>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-target="timeline">Process Timeline</button>
+            <button class="tab-btn" data-target="flashcards">Key Terms (Flashcards)</button>
+            <button class="tab-btn" data-target="quiz">Knowledge Quiz</button>
+            <button class="tab-btn" data-target="chat">Election Assistant Chat</button>
+        </nav>
+
+        <main class="content-area">
+            <!-- Timeline Section -->
+            <section id="timeline" class="tab-content active">
+                <div class="section-header">
+                    <h2>Election Process Timeline</h2>
+                    <p>Follow the journey from the announcement of elections to the formation of the government.</p>
+                </div>
+                <div class="timeline-container" id="timeline-container">
+                    <!-- Timeline items will be injected by JS -->
+                </div>
+            </section>
+
+            <!-- Flashcards Section -->
+            <section id="flashcards" class="tab-content">
+                <div class="section-header">
+                    <h2>Key Terms</h2>
+                    <p>Click on the cards to reveal the definitions of crucial electoral concepts.</p>
+                </div>
+                <div class="flashcards-grid" id="flashcards-container">
+                    <!-- Flashcards will be injected by JS -->
+                </div>
+            </section>
+
+            <!-- Quiz Section -->
+            <section id="quiz" class="tab-content">
+                <div class="section-header">
+                    <h2>Test Your Knowledge</h2>
+                    <p>Take this interactive quiz to see how much you know about the Indian Election System.</p>
+                </div>
+                <div class="quiz-container">
+                    <div id="quiz-intro" class="quiz-state active">
+                        <h3>Ready to test your knowledge?</h3>
+                        <button id="start-quiz-btn" class="primary-btn">Start Quiz</button>
+                    </div>
+                    <div id="quiz-question" class="quiz-state">
+                        <div class="quiz-header">
+                            <span id="question-tracker">Question 1/5</span>
+                        </div>
+                        <h3 id="question-text">Question goes here</h3>
+                        <div class="options-grid" id="options-container">
+                            <!-- Options injected by JS -->
+                        </div>
+                        <div id="feedback-message" class="feedback-message"></div>
+                        <button id="next-btn" class="primary-btn hidden">Next Question</button>
+                    </div>
+                    <div id="quiz-results" class="quiz-state">
+                        <h3>Quiz Completed!</h3>
+                        <div class="score-display">
+                            <span id="score-text">0</span> / <span id="total-text">5</span>
+                        </div>
+                        <p id="result-message">Great job!</p>
+                        <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chat Section -->
+            <section id="chat" class="tab-content">
+                <div class="section-header">
+                    <h2>Election Assistant Chat</h2>
+                    <p>Ask questions or choose a topic to learn more about the complete election process.</p>
+                </div>
+                <div class="chat-container">
+                    <div class="chat-window" id="chat-window">
+                        <div class="message bot-message">
+                            Hello! I am your Indian Election Assistant. How can I help you today? You can choose a suggested topic below or type your question.
+                        </div>
+                    </div>
+                    <div class="chat-suggestions" id="chat-suggestions">
+                        <!-- Suggestions injected by JS -->
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="Ask about the election process..." />
+                        <button id="send-chat-btn" class="primary-btn">Send</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Educational Purpose Only. Information based on the Election Commission of India guidelines.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
